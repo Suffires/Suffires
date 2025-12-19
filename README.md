@@ -1,21 +1,18 @@
-# LiteBrowse 🌐
-A lightweight, open‑source browser designed for low‑end devices.  
-Built to deliver speed, simplicity, and essential features without heavy resource usage.
+## Getting Started
 
-## ✨ Features
-- 🚀 Fast startup and page rendering
-- 📑 Tabbed browsing with low memory footprint
-- ⭐ Basic bookmark management
-- 🔒 Privacy‑focused design
-- 🖥️ Optimized for devices with limited RAM and CPU
+Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
 
-## 📦 Getting Started
-### Prerequisites
-- Java 17+
-- Maven or Gradle
+## Folder Structure
 
-### Installation
-```bash
-git clone https://github.com/yourusername/LiteBrowse.git
-cd LiteBrowse
-mvn clean install
+The workspace contains two folders by default, where:
+
+- `src`: the folder to maintain sources
+- `lib`: the folder to maintain dependencies
+
+Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+
+> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+
+## Dependency Management
+
+The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
