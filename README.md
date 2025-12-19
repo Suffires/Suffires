@@ -1,16 +1,21 @@
-## Hi there 👋
+# LiteBrowse 🌐
+A lightweight, open‑source browser designed for low‑end devices.  
+Built to deliver speed, simplicity, and essential features without heavy resource usage.
 
-<!--
-**Suffires/Suffires** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ✨ Features
+- 🚀 Fast startup and page rendering
+- 📑 Tabbed browsing with low memory footprint
+- ⭐ Basic bookmark management
+- 🔒 Privacy‑focused design
+- 🖥️ Optimized for devices with limited RAM and CPU
 
-Here are some ideas to get you started:
+## 📦 Getting Started
+### Prerequisites
+- Java 17+
+- Maven or Gradle
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Installation
+```bash
+git clone https://github.com/yourusername/LiteBrowse.git
+cd LiteBrowse
+mvn clean install
